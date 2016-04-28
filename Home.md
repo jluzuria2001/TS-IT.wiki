@@ -13,7 +13,7 @@ Lunching the scripts:
 4. mqtest1 (lunch a subscriber)
 
 5. mqtest2 (lunch a publisher)
-\\
-on the subs you will receive this message:
-\\
-`A message publish using mqtt-sn`
+
+   on the subs you will receive this message:
+
+   `A message publish using mqtt-sn`
