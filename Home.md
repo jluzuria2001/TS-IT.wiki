@@ -1,0 +1,17 @@
+Welcome to the TS-IT wiki!
+
+Lunching the scripts:
+
+1. installconti (install contiki)
+
+2. mqttsnlunchbroker (lunch mqttbroker)
+![mqtt-broker](https://github.com/jluzuria2001/TS-IT/blob/master/img/lunch-broker.png)
+
+3. mqttsnlunchgateway (lunch the java gateway)
+![Gateway](https://github.com/jluzuria2001/TS-IT/blob/master/img/lunch-Gateway.png)
+
+4. mqtest1 (lunch a subscriber)
+
+5. mqtest2 (lunch a publisher)
+on the subs you will receive this message:
+`A message publish using mqtt-sn`
