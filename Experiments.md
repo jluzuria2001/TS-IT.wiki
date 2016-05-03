@@ -1,6 +1,8 @@
 # Pings between the RPi and the nodes:
 
-from RPi to BR
+In the middle of a transmission of mqtt-sn messages on the network
+
+from RPi to Border-Router (1 hop)
 
 
     `---  ping statistics ---
@@ -8,7 +10,7 @@ from RPi to BR
     rtt min/avg/max/mdev = 19.961/20.393/28.182/0.390 ms`
 
 
-from RPi to z1-Mote
+from RPi to z1-Mote (mqtt-sn producer) (2 hops)
 
     `--- ping statistics ---
     2367 packets transmitted, 2356 received, 0% packet loss, time 2370709ms
