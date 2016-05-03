@@ -16,6 +16,7 @@ Lunching the scripts:
 1. installconti (install contiki)
 
 1.1     Flash the devices with the corresponding firmware.
+
 `make border-router.upload MOTES=/dev/ttyUSB0
 make example.upload MOTES=/dev/ttyUSB1`
 
