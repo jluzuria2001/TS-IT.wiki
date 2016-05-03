@@ -1,5 +1,12 @@
 Welcome to the TS-IT wiki!
 
+## Hardware Part:
+
+Our scenario consist of: 
+![Gateway](https://github.com/jluzuria2001/TS-IT/blob/master/img/scenario1.png)
+
+
+## Software Part:
 Lunching the scripts:
 
 1. installconti (install contiki)
