@@ -3,6 +3,7 @@ Welcome to the TS-IT wiki!
 ## Hardware Part:
 
 Our scenario consist of: 
+
 ![Gateway](https://github.com/jluzuria2001/TS-IT/blob/master/img/scenario1.png)
 
 
@@ -10,6 +11,8 @@ Our scenario consist of:
 Lunching the scripts:
 
 1. installconti (install contiki)
+
+     Flash the devices with the corresponding firmware.
 
 2. mqttsnlunchbroker (lunch mqttbroker)
 ![mqtt-broker](https://github.com/jluzuria2001/TS-IT/blob/master/img/lunch-broker.png)
