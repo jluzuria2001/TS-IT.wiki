@@ -8,6 +8,9 @@ Our scenario consist of:
 
 
 ## Software Part:
+
+Clone the repository on the home folder of your user with the name "mqtools".
+
 Lunching the scripts:
 
 1. installconti (install contiki)
