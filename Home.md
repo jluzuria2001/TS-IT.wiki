@@ -15,7 +15,11 @@ Lunching the scripts:
 
 1. installconti (install contiki)
 
-     Flash the devices with the corresponding firmware.
+1.1     Flash the devices with the corresponding firmware.
+`make border-router.upload MOTES=/dev/ttyUSB0
+make example.upload MOTES=/dev/ttyUSB1`
+
+1.2     launch the tunnel with the adequate IPv6 address as a PREFIX 
 
 2. mqttsnlunchbroker (lunch mqttbroker)
 ![mqtt-broker](https://github.com/jluzuria2001/TS-IT/blob/master/img/lunch-broker.png)
