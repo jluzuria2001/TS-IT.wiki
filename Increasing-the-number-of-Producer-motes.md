@@ -29,3 +29,7 @@ We have or scenario composed by:
 ![Gateway](https://github.com/jluzuria2001/TS-IT/blob/master/img/4pubs.png)
 
 The results as we can see depend on the hardware resources of the devices involved.
+
+With 5 clients publishing at the same time start to appear a degradation in the transmission of messages, where we have cases where some clients are disconnected from the gateway and other where are maintaining all the nodes up to the end of the test but with a significant quantity of message losses. Here is a graph of this case:
+
+![Gateway](https://github.com/jluzuria2001/TS-IT/blob/master/img/5pubs.png)
