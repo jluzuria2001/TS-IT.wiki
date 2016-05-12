@@ -1,5 +1,7 @@
 We are analyzing the performance of network via increasing number of producer motes while we are observing its effect on the message`s delivery time and if messages losses exist.
 
+![Gateway](https://github.com/jluzuria2001/TS-IT/blob/master/img/scenario2.JPG)
+
 ## Description:
 During 30 minutes each mote is publishing 1 message per second to the broker using the MQTT-SN protocol.
 The content of a message is:
