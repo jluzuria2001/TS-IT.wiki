@@ -1,5 +1,7 @@
 ## Why?
-The main difference will be the RE-Mote have more ROM/RAM available,
+Because using the Z1 mote type we are limited by the restricted ROM memory. So we are going to use Re-Mote devices.
+
+The main difference among these devices will be that the RE-Mote have more ROM/RAM available,
 
 | Device        | ROM (KB)      | RAM (KB)  |
 | ------------- |:-------------:| ---------:|
@@ -7,7 +9,7 @@ The main difference will be the RE-Mote have more ROM/RAM available,
 | RE-Mote       | 512           |   32      |
 
 
-thats mean that support a larger routing table and enabled resources.
+Thats mean that RE-Mote can support a larger routing table and enabled resources.
 
 ## The scenario
 A photo of our scenario using the Re-Mote devices:
